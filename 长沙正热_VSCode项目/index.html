@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="长沙城市文旅体验网站——山水、烟火、夜色与年轻人的城市漫游。">
+<title>长沙 CHANGSHA / 城市正在发热</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="#top" class="logo">CS<span>.</span>NOW</a>
+  <div class="nav-links">
+    <a href="#spots">去哪里</a><a href="#routes">怎么玩</a><a href="#food">吃什么</a><a href="#night">夜长沙</a>
+  </div>
+  <button class="menu-btn" onclick="openModal('menu')">☰</button>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy reveal">
+    <div class="eyebrow"><i></i>CHANGSHA / CITY GUIDE 2026</div>
+    <h1>长沙<br><em>正热</em></h1>
+    <p class="hero-sub">一座把湘江风、山野绿、老街烟火和城市霓虹混在一起的地方。别急着赶景点，先走进长沙的生活。</p>
+    <div class="hero-actions">
+      <a class="btn" href="#spots">开始漫游 →</a>
+      <button class="btn light" onclick="openModal('tips')">旅行小贴士</button>
+    </div>
+    <div class="hero-note">山水 · 烟火 · 夜色 · 年轻</div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="hero-photo">
+      <img src="https://img2.voc.com.cn/9/2026/04/13/04f581fafdafaaff8e3ac0b8e945c1be7f03386c1776046817.jpg" alt="长沙橘子洲实拍">
+      <div class="photo-caption">ORANGE ISLAND / 实拍</div>
+    </div>
+    <div class="sticker">CITY<br>IS<br>ALIVE</div>
+  </div>
+</section>
+
+<div class="marquee"><div class="marquee-track">
+  长沙正热 ✦ 湘江吹风 ✦ 岳麓慢走 ✦ 五一夜游 ✦ 太平街吃一圈 ✦ 长沙正热 ✦ 湘江吹风 ✦ 岳麓慢走 ✦ 五一夜游 ✦ 太平街吃一圈 ✦
+</div></div>
+
+<section class="section spots" id="spots">
+  <div class="section-head reveal">
+    <div><div class="kicker">01 / SPOTS</div><h2>先去这些<br>地方。</h2></div>
+    <p class="section-intro">把长沙拆成四种颜色：湘江的蓝、山林的绿、街巷的橙，以及入夜后的霓虹。每一处都适合慢慢走。</p>
+  </div>
+  <div class="spot-grid">
+    <article class="spot reveal" onclick="openModal('orange')">
+      <img src="https://img2.voc.com.cn/9/2026/04/13/04f581fafdafaaff8e3ac0b8e945c1be7f03386c1776046817.jpg" alt="橘子洲实拍">
+      <div class="spot-info"><div><h3>橘子洲</h3><p>湘江中央的一条长洲，适合傍晚散步。</p></div><span class="arrow">↗</span></div>
+    </article>
+    <article class="spot reveal" onclick="openModal('yuelu')">
+      <img src="https://ecywang.com/pic/%E5%B2%B3%E9%BA%93%E5%B1%B1%E7%88%B1%E6%99%9A%E4%BA%AD/" alt="爱晚亭实拍">
+      <div class="spot-info"><div><h3>岳麓山</h3><p>从山脚走到爱晚亭，城市突然安静下来。</p></div><span class="arrow">↗</span></div>
+    </article>
+    <article class="spot reveal" onclick="openModal('wuyi')">
+      <img src="https://dimg04.c-ctrip.com/images/1mh0e12000ayut0r6B5DF_W_640_10000.jpg?proc=autoorient" alt="五一广场实拍">
+      <div class="spot-info"><div><h3>五一广场</h3><p>长沙城市节奏最密集的一块区域。</p></div><span class="arrow">↗</span></div>
+    </article>
+    <article class="spot reveal" onclick="openModal('dufu')">
+      <img src="https://newbbs-fd.zol-img.com.cn/t_s1200x5000/g4/M07/01/04/Cg-4zFT763aIEJxLAA9mLIHg5KAAAWTfwL-lZkAD2ZE461.jpg" alt="杜甫江阁夜景实拍">
+      <div class="spot-info"><div><h3>杜甫江阁</h3><p>湘江边的夜景坐标，适合把夜色留到最后。</p></div><span class="arrow">↗</span></div>
+    </article>
+  </div>
+</section>
+
+<section class="section routes" id="routes">
+  <div class="section-head reveal">
+    <div><div class="kicker">02 / WALKING ROUTES</div><h2>不赶路，<br>才像长沙。</h2></div>
+    <p class="section-intro">用半天时间，把景点变成一条真正可以走完、吃完、拍完的城市路线。</p>
+  </div>
+  <div class="route-layout">
+    <div class="route-list reveal">
+      <div class="route-item" onclick="changeRoute(0)"><span class="route-no">01</span><strong class="route-title">湘江散步线</strong><span class="route-time">3H</span></div>
+      <div class="route-item" onclick="changeRoute(1)"><span class="route-no">02</span><strong class="route-title">山与书院线</strong><span class="route-time">4H</span></div>
+      <div class="route-item" onclick="changeRoute(2)"><span class="route-no">03</span><strong class="route-title">老街烟火线</strong><span class="route-time">3H</span></div>
+      <div class="route-item" onclick="changeRoute(3)"><span class="route-no">04</span><strong class="route-title">夜色长沙线</strong><span class="route-time">5H</span></div>
+    </div>
+    <div class="route-preview reveal">
+      <img id="routeImg" src="https://img2.voc.com.cn/9/2026/04/13/04f581fafdafaaff8e3ac0b8e945c1be7f03386c1776046817.jpg" alt="路线预览">
+      <div class="route-overlay"><span id="routeTag">RIVER / 01</span><h3 id="routeName">橘子洲 → 湘江风光带 → 杜甫江阁</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="food">
+  <div class="food-layout">
+    <div class="food-copy reveal">
+      <div class="kicker">03 / LOCAL FLAVOR</div>
+      <h2>来长沙，<br>胃也要旅行。</h2>
+      <p class="section-intro">真正的长沙味道不只在“必吃榜”，也藏在夜市、社区和一条条老街里。留一点空腹给偶遇。</p>
+      <div class="food-list">
+        <div class="food-row"><strong>臭豆腐</strong><span>外脆 · 内软 · 汤汁足</span></div>
+        <div class="food-row"><strong>小炒黄牛肉</strong><span>下饭的城市速度</span></div>
+        <div class="food-row"><strong>长沙米粉</strong><span>早餐从一碗粉开始</span></div>
+        <div class="food-row"><strong>糖油粑粑</strong><span>甜味收尾</span></div>
+      </div>
+    </div>
+    <div class="food-photo reveal">
+      <img src="https://www.vjshi.com/watch/6467535.html" alt="长沙太平街实拍">
+      <div class="food-tag">STREET FOOD / 老街实拍</div>
+    </div>
+  </div>
+</section>
+
+<section class="section night" id="night">
+  <div class="section-head reveal">
+    <div><div class="kicker">04 / AFTER DARK</div><h2>天黑以后，<br>长沙才开始。</h2></div>
+    <p class="section-intro">霓虹、江风、人群和一座座亮起来的建筑，把城市切换成另一种节奏。</p>
+  </div>
+  <div class="carousel reveal">
+    <div class="slides" id="slides">
+      <div class="slide"><img src="https://dimg04.c-ctrip.com/images/1mh0e12000ayut0r6B5DF_W_640_10000.jpg?proc=autoorient" alt="五一广场夜景"><div class="slide-content"><small>01 / CITY LIGHTS</small><h3>五一广场</h3><p>把长沙的年轻与热闹一次看完。</p></div></div>
+      <div class="slide"><img src="https://newbbs-fd.zol-img.com.cn/t_s1200x5000/g4/M07/01/04/Cg-4zFT763aIEJxLAA9mLIHg5KAAAWTfwL-lZkAD2ZE461.jpg" alt="杜甫江阁夜景"><div class="slide-content"><small>02 / RIVER NIGHT</small><h3>杜甫江阁</h3><p>沿湘江走一段，把城市灯火放进镜头。</p></div></div>
+      <div class="slide"><img src="https://static.xsite.com.cn/ganbai.com.cn/images/2024/12/10/aa52ce9642987443f6347246bfe7ec48.jpg" alt="长沙城市夜景"><div class="slide-content"><small>03 / URBAN PULSE</small><h3>城市霓虹</h3><p>人群、广告牌、晚风，都是长沙的一部分。</p></div></div>
+    </div>
+    <div class="carousel-controls"><button class="cbtn" onclick="prevSlide()">←</button><button class="cbtn" onclick="nextSlide()">→</button></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head reveal">
+    <div><div class="kicker">05 / BUILD YOUR DAY</div><h2>拼一份<br>你的长沙。</h2></div>
+    <p class="section-intro">勾选你想体验的内容，生成一份轻量版城市漫游建议。适合作业展示，也适合真的出发。</p>
+  </div>
+  <div class="planner reveal">
+    <div class="plan-panel">
+      <h3>今天想怎么玩？</h3>
+      <div class="checks">
+        <label class="check"><input type="checkbox" value="湘江边散步"> 湘江边散步</label>
+        <label class="check"><input type="checkbox" value="岳麓山慢走"> 岳麓山慢走</label>
+        <label class="check"><input type="checkbox" value="老街吃一圈"> 老街吃一圈</label>
+        <label class="check"><input type="checkbox" value="夜游五一"> 夜游五一</label>
+      </div>
+      <button class="small-btn" onclick="makePlan()">生成我的路线</button>
+    </div>
+    <div class="plan-panel">
+      <h3>YOUR DAY / 01</h3>
+      <p class="result" id="result">选择左侧内容，生成你的长沙漫游清单。</p>
+      <button class="small-btn" onclick="openModal('tips')">查看出行提示</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <h2>长沙<br>正热。</h2>
+    <div class="footer-right">CHANGSHA / CITY GUIDE<br><br>本页面为课程作业概念网站。页面所使用的城市照片来自公开网络素材，仅用于视觉展示；正式发布时请根据原作者/平台要求取得授权。</div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 CS.NOW</span><span>山水 · 烟火 · 夜色 · 年轻</span></div>
+</footer>
+
+<div class="modal" id="modal" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal()">×</button>
+    <div class="kicker">CITY NOTE</div>
+    <h3 id="modalTitle">旅行小贴士</h3>
+    <p id="modalText"></p>
+    <div class="modal-list" id="modalList"></div>
+  </div>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
